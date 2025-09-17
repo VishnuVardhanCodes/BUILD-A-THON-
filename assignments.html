@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Assignments • Student Portal</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <div class="brand"><div class="logo"></div> Student Portal</div>
+        <nav class="nav-links">
+          <a href="index.html" data-nav="home">Home</a>
+          <a href="courses.html" data-nav="courses">Courses</a>
+          <a href="assignments.html" data-nav="assignments" class="active">Assignments</a>
+          <a href="dashboard.html" data-nav="dashboard">Dashboard</a>
+          <a href="login.html" class="button ghost" data-auth-toggle>Login</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="section">
+        <h1>Assignments</h1>
+        <p class="muted">Upcoming and recent assignments</p>
+        <div class="spacer-s"></div>
+        <div class="card">
+          <table class="table" id="assignmentsTable">
+            <thead>
+              <tr>
+                <th>Course</th>
+                <th>Assignment</th>
+                <th>Due</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© <span id="year"></span> Student Portal</div>
+    </footer>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+  </html>
+
+

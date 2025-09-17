@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dashboard • Student Portal</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <div class="brand"><div class="logo"></div> Student Portal</div>
+        <nav class="nav-links">
+          <a href="index.html" data-nav="home">Home</a>
+          <a href="courses.html" data-nav="courses">Courses</a>
+          <a href="assignments.html" data-nav="assignments">Assignments</a>
+          <a href="dashboard.html" data-nav="dashboard" class="active">Dashboard</a>
+          <a href="#" class="button ghost" id="logoutBtn">Logout</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="section">
+        <h1 id="greeting">Dashboard</h1>
+        <p class="muted">Your quick glance at courses and assignments.</p>
+        <div class="spacer-m"></div>
+        <div class="grid">
+          <div class="card">
+            <h3>Enrolled Courses</h3>
+            <p class="muted">You're enrolled in <strong id="enrollCount">0</strong> courses.</p>
+          </div>
+          <div class="card">
+            <h3>Assignments Due</h3>
+            <p class="muted"><strong id="dueCount">0</strong> due this week.</p>
+          </div>
+          <div class="card">
+            <h3>Progress</h3>
+            <p class="muted">Overall completion: <strong id="progressPct">72%</strong></p>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <h2>Recent Assignments</h2>
+        <div class="card">
+          <table class="table" id="recentAssignments">
+            <thead>
+              <tr><th>Course</th><th>Assignment</th><th>Due</th><th>Status</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© <span id="year"></span> Student Portal</div>
+    </footer>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+  </html>
+
+

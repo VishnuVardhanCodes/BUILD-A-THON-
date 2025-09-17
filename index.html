@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Student Portal</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <div class="brand"><div class="logo"></div> Student Portal</div>
+        <nav class="nav-links">
+          <a href="index.html" data-nav="home" class="active">Home</a>
+          <a href="courses.html" data-nav="courses">Courses</a>
+          <a href="assignments.html" data-nav="assignments">Assignments</a>
+          <a href="dashboard.html" data-nav="dashboard">Dashboard</a>
+          <a href="login.html" class="button ghost" data-auth-toggle>Login</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <div class="hero-inner">
+          <div>
+            <h1>Learn better. Stay organized. Achieve more.</h1>
+            <p>One modern place for your courses, assignments, and progress. Fast, responsive, and built for students.</p>
+            <div class="cta">
+              <a href="courses.html" class="button primary">Browse Courses</a>
+              <a href="dashboard.html" class="button">Go to Dashboard</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <div class="hero-stat">
+              <h3>Active Courses</h3>
+              <p>12</p>
+            </div>
+            <div class="hero-stat">
+              <h3>Assignments Due</h3>
+              <p>4</p>
+            </div>
+            <div class="hero-stat">
+              <h3>Completed</h3>
+              <p>32</p>
+            </div>
+            <div class="hero-stat">
+              <h3>GPA</h3>
+              <p>3.8</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Why this portal?</h2>
+        <p class="muted">Clean design, quick navigation, and everything you need for your study routine.</p>
+        <div class="grid">
+          <div class="card">
+            <h3>All-in-one</h3>
+            <p>Courses, assignments, and progress tracking in one place.</p>
+          </div>
+          <div class="card">
+            <h3>Works anywhere</h3>
+            <p>Responsive layout optimized for desktop, tablet, and mobile.</p>
+          </div>
+          <div class="card">
+            <h3>Simple setup</h3>
+            <p>No backend required by default. Use localStorage for auth demo.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© <span id="year"></span> Student Portal</div>
+    </footer>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+  </html>
+
+

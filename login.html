@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Login • Student Portal</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <div class="brand"><div class="logo"></div> Student Portal</div>
+        <nav class="nav-links">
+          <a href="index.html" data-nav="home">Home</a>
+          <a href="courses.html" data-nav="courses">Courses</a>
+          <a href="assignments.html" data-nav="assignments">Assignments</a>
+          <a href="dashboard.html" data-nav="dashboard">Dashboard</a>
+          <a href="login.html" class="button ghost active" data-auth-toggle>Login</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="section" style="max-width: 520px; margin: 0 auto;">
+        <h1>Welcome back</h1>
+        <p class="muted">Use any email to demo. Password is not validated.</p>
+        <div class="spacer-s"></div>
+
+        <form id="loginForm" class="card" novalidate>
+          <div class="field">
+            <label for="email">Email</label>
+            <input class="input" type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+          <div class="spacer-m"></div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input class="input" type="password" id="password" name="password" placeholder="••••••••" required minlength="4" />
+          </div>
+          <div class="spacer-m"></div>
+          <div id="loginError" class="error hidden">Please enter a valid email and password.</div>
+          <div class="spacer-s"></div>
+          <div class="form-actions">
+            <button class="button primary" type="submit">Login</button>
+            <span class="note">New here? No signup needed for demo.</span>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© <span id="year"></span> Student Portal</div>
+    </footer>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+  </html>
+
+
